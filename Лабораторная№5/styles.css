@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(120deg, #f0f4ff, #e6f7ff);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 980px;
+  margin: 36px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.10);
+}
+
+.header h1 { margin: 0 0 6px; }
+.subtitle { margin: 0 0 18px; color: #555; }
+
+.card {
+  border: 1px solid #e5ebff;
+  background: #f9fbff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+input[type="text"] {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px 12px;
+  border: 1px solid #d9e2ff;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary { background: #4f7cff; color: #fff; }
+.btn-primary:hover { background: #3c66e0; }
+
+.btn-danger { background: #ff4f4f; color: #fff; }
+.btn-danger:hover { background: #e04343; }
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid #d9e2ff;
+  color: #334;
+}
+.btn-ghost:hover { background: #edf2ff; }
+
+.status {
+  margin-top: 10px;
+  color: #2f3a4f;
+  font-weight: 600;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+.task {
+  background: #fff;
+  border: 1px solid #e5ebff;
+  border-radius: 12px;
+  padding: 14px;
+  transition: transform .15s, box-shadow .15s;
+}
+.task:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,0.06); }
+
+.task-title {
+  font-weight: 650;
+  margin: 0;
+  color: #1f2a44;
+  word-break: break-word;
+}
+
+.task.completed {
+  background: #f3fff5;
+  border-color: #c8f1d1;
+}
+.task.completed .task-title {
+  text-decoration: line-through;
+  color: #2f7a44;
+}
+
+.task-actions { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+.footer { margin-top: 14px; color: #666; }
